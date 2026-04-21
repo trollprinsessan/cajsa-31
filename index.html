@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>✦ GRATTIS LILLSPJOSH ✦</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bungee&family=Rubik+Mono+One&family=VT323&family=Space+Mono:wght@400;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    width: 100%;
+    overflow-x: hidden;
+    background: #ff00aa;
+    color: #000;
+    font-family: 'Space Mono', monospace;
+  }
+
+  body {
+    background:
+      repeating-linear-gradient(45deg, #ff00aa 0 20px, #ff3ec8 20px 40px);
+    min-height: 100vh;
+    padding: 0;
+  }
+
+  /* ============ MARQUEE BAR ============ */
+  .marquee {
+    background: #000;
+    color: #fffb00;
+    font-family: 'VT323', monospace;
+    font-size: 22px;
+    padding: 6px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    border-bottom: 3px solid #fffb00;
+    letter-spacing: 2px;
+  }
+  .marquee-inner {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 22s linear infinite;
+  }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+
+  /* ============ HERO ============ */
+  .hero {
+    padding: 28px 18px 20px;
+    text-align: center;
+    position: relative;
+  }
+
+  .pretitle {
+    font-family: 'VT323', monospace;
+    font-size: 20px;
+    color: #00ffee;
+    background: #000;
+    display: inline-block;
+    padding: 3px 12px;
+    border: 2px solid #fffb00;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+    transform: rotate(-2deg);
+  }
+
+  h1.grattis {
+    font-family: 'Rubik Mono One', sans-serif;
+    font-size: 68px;
+    line-height: 0.88;
+    color: #fffb00;
+    -webkit-text-stroke: 2px #000;
+    text-shadow:
+      4px 4px 0 #000,
+      8px 8px 0 #00ffee;
+    letter-spacing: -2px;
+    transform: rotate(-3deg);
+    margin-bottom: 6px;
+  }
+
+  .lillspjosh {
+    font-family: 'Bungee', sans-serif;
+    font-size: 48px;
+    line-height: 0.95;
+    color: #fff;
+    -webkit-text-stroke: 2px #000;
+    text-shadow: 3px 3px 0 #ff00aa, 6px 6px 0 #000;
+    transform: rotate(2deg);
+    margin-top: 10px;
+    word-break: break-word;
+  }
+
+  .age {
+    font-family: 'Rubik Mono One', sans-serif;
+    font-size: 140px;
+    line-height: 1;
+    color: #00ffee;
+    -webkit-text-stroke: 3px #000;
+    text-shadow: 6px 6px 0 #000, 12px 12px 0 #fffb00;
+    margin: 18px 0 0;
+  }
+
+  .age-sub {
+    font-family: 'VT323', monospace;
+    font-size: 28px;
+    color: #000;
+    background: #fffb00;
+    display: inline-block;
+    padding: 4px 14px;
+    border: 3px solid #000;
+    margin-top: -10px;
+    letter-spacing: 4px;
+  }
+
+  /* ============ GIF STRIP ============ */
+  .gif-strip {
+    display: flex;
+    gap: 6px;
+    padding: 16px 10px;
+    overflow-x: auto;
+    background: #000;
+    border-top: 4px solid #fffb00;
+    border-bottom: 4px solid #fffb00;
+    scrollbar-width: none;
+  }
+  .gif-strip::-webkit-scrollbar { display: none; }
+  .gif-strip img {
+    height: 110px;
+    width: auto;
+    flex-shrink: 0;
+    border: 3px solid #fffb00;
+    background: #fff;
+  }
+
+  /* ============ PRESENTKORT CARD ============ */
+  .kort-wrap {
+    padding: 30px 16px 20px;
+  }
+
+  .kort {
+    background: #000;
+    border: 4px solid #fffb00;
+    box-shadow: 10px 10px 0 #00ffee, 10px 10px 0 4px #000;
+    padding: 20px 18px 26px;
+    position: relative;
+    color: #fff;
+  }
+
+  .kort::before {
+    content: "✦ PRESENTKORT ✦";
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-2deg);
+    background: #ff00aa;
+    color: #fffb00;
+    font-family: 'Bungee', sans-serif;
+    font-size: 16px;
+    padding: 4px 14px;
+    border: 3px solid #000;
+    letter-spacing: 2px;
+    white-space: nowrap;
+  }
+
+  .kort-title {
+    font-family: 'Rubik Mono One', sans-serif;
+    font-size: 38px;
+    line-height: 0.92;
+    color: #fffb00;
+    text-align: center;
+    margin: 14px 0 8px;
+    letter-spacing: -1px;
+  }
+
+  .kort-title span {
+    color: #00ffee;
+    display: block;
+    font-size: 26px;
+    margin-top: 4px;
+  }
+
+  .crystal {
+    display: block;
+    margin: 10px auto 14px;
+    width: 120px;
+    height: 120px;
+    border: 3px solid #ff00aa;
+    background: #fff;
+  }
+
+  .innehaller {
+    font-family: 'VT323', monospace;
+    font-size: 22px;
+    color: #00ffee;
+    text-align: center;
+    letter-spacing: 4px;
+    margin: 18px 0 10px;
+    border-top: 2px dashed #fffb00;
+    border-bottom: 2px dashed #fffb00;
+    padding: 6px 0;
+  }
+
+  ul.lista {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 8px;
+  }
+  ul.lista li {
+    font-family: 'Space Mono', monospace;
+    font-size: 17px;
+    line-height: 1.4;
+    padding: 10px 0 10px 32px;
+    border-bottom: 2px dotted #444;
+    position: relative;
+    color: #fff;
+  }
+  ul.lista li::before {
+    content: "➤";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    color: #fffb00;
+    font-size: 18px;
+  }
+  ul.lista li strong {
+    color: #ff00aa;
+    font-weight: 700;
+  }
+
+  /* ============ PLATS ============ */
+  .plats {
+    margin: 24px 0 8px;
+    text-align: center;
+    padding: 18px 10px;
+    background: #00ffee;
+    color: #000;
+    border: 4px solid #000;
+    transform: rotate(-1deg);
+  }
+  .plats-label {
+    font-family: 'VT323', monospace;
+    font-size: 20px;
+    letter-spacing: 5px;
+    display: block;
+  }
+  .plats-name {
+    font-family: 'Bungee', sans-serif;
+    font-size: 44px;
+    line-height: 1;
+    display: block;
+    margin-top: 4px;
+    text-shadow: 3px 3px 0 #ff00aa;
+  }
+
+  /* ============ FLOATING GIF ACCENTS ============ */
+  .float-gif {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    pointer-events: none;
+    z-index: 5;
+  }
+  .fg-1 { top: 80px; right: 8px; transform: rotate(12deg); }
+  .fg-2 { top: 220px; left: 4px; transform: rotate(-15deg); }
+
+  /* ============ FINAL BLOCK ============ */
+  .slut {
+    padding: 30px 20px 50px;
+    text-align: center;
+  }
+
+  .puss {
+    font-family: 'Rubik Mono One', sans-serif;
+    font-size: 54px;
+    color: #fffb00;
+    -webkit-text-stroke: 2px #000;
+    text-shadow: 4px 4px 0 #000;
+    line-height: 0.9;
+    transform: rotate(-4deg);
+    display: inline-block;
+  }
+
+  .signed {
+    font-family: 'VT323', monospace;
+    font-size: 30px;
+    color: #000;
+    background: #fffb00;
+    display: inline-block;
+    padding: 6px 16px;
+    border: 3px solid #000;
+    margin-top: 20px;
+    transform: rotate(2deg);
+  }
+
+  .stars {
+    font-family: 'VT323', monospace;
+    font-size: 34px;
+    color: #000;
+    letter-spacing: 8px;
+    margin-top: 20px;
+  }
+
+  .blink {
+    animation: blink 0.9s steps(2, start) infinite;
+  }
+  @keyframes blink {
+    to { visibility: hidden; }
+  }
+
+  /* ============ SCROLL-TRIGGERED WIGGLE ============ */
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+  }
+  h1.grattis { animation: wiggle 2.2s ease-in-out infinite; }
+
+  /* ============ DESKTOP (still caps width for mobile-first feel) ============ */
+  @media (min-width: 640px) {
+    body { display: flex; justify-content: center; }
+    .wrap {
+      max-width: 480px;
+      width: 100%;
+      border-left: 4px dashed #000;
+      border-right: 4px dashed #000;
+      background: inherit;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="marquee">
+    <div class="marquee-inner">
+      ✦ GRATTIS CAJSA ✦ 31 ÅR ✦ PREMIUM SPÅDOM &amp; TAROT ✦ TURKISKT KAFFE ✦ KRISTALL ATT TA HEM ✦ CAFÉ BLÅ ✦ GRATTIS LILLSPJOSH ✦
+    </div>
+  </div>
+
+  <section class="hero">
+    <img src="crystal-ball.gif" alt="" class="float-gif fg-1">
+    <img src="200w (9).gif" alt="" class="float-gif fg-2">
+
+    <div class="pretitle">▸ TILL MIN LILLASYSTER ◂</div>
+    <h1 class="grattis">GRATTIS!</h1>
+    <div class="lillspjosh">LILLSPJOSH</div>
+    <div class="age">31</div>
+    <div class="age-sub">※ÅR GAMMAL※</div>
+  </section>
+
+  <div class="gif-strip" aria-hidden="true">
+    <img src="03ff0802a3825ccde6343f76e5cc7bae.gif" alt="">
+    <img src="future-1-5291.gif" alt="">
+    <img src="1813758_a7967.gif" alt="">
+    <img src="200w (9) copy.gif" alt="">
+    <img src="crystal-ball.gif" alt="">
+    <img src="200w (9).gif" alt="">
+  </div>
+
+  <section class="kort-wrap">
+    <div class="kort">
+      <h2 class="kort-title">PREMIUM<br>SPÅDOM<span>&amp; TAROT ✦ PÅ PLATS</span></h2>
+
+      <img src="crystal-ball.gif" alt="" class="crystal">
+
+      <div class="innehaller">▼ DETTA INGÅR ▼</div>
+
+      <ul class="lista">
+        <li><strong>Turkiskt kaffe</strong> — bryggt, druckit, vänt upp &amp; ner</li>
+        <li><strong>Tarotläsning</strong> — <strong>3 frågor per kort</strong>, djupdyk</li>
+        <li><strong>Sammanfattning</strong> — röd tråd genom din läsning</li>
+        <li><strong>En utvald kristall</strong> att ta med hem ✦</li>
+      </ul>
+
+      <div class="plats">
+        <span class="plats-label">▸ PLATS ◂</span>
+        <span class="plats-name">CAFÉ BLÅ</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="slut">
+    <div class="puss">PUSS &amp;<br>KRAM!</div><br>
+    <div class="signed">// stora syrran</div>
+    <div class="stars blink">✦ ✦ ✦ ✦ ✦</div>
+  </section>
+
+</div>
+</body>
+</html>
